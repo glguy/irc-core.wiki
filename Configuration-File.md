@@ -11,7 +11,7 @@ Learn more about this file format at [config-value](http://hackage.haskell.org/p
 
 | setting            | type                | description                                                                                |
 |--------------------|---------------------|--------------------------------------------------------------------------------------------|
-| `defaults`         | server              | These settings are used for all connections                                                |
+| `defaults`         | [[server|Server Settings]] | These settings are used for all connections                                                |
 | `servers`          | list of [[servers|Server Settings]]     | These settings are used to override defaults when the hostname matches                     |
 | `palette`          | [[palette|Palette Configuration]] | Client color overrides                                                                     |
 | `window-names`     | text                | Names of windows (typically overridden on non QWERTY layouts)                              |
@@ -21,7 +21,7 @@ Learn more about this file format at [config-value](http://hackage.haskell.org/p
 | `url-opener`       | text                | Command to execute with URL parameter for `/url` e.g. gnome-open on GNOME or open on macOS |
 | `ignores`          | list of text        | Initial list of nicknames to ignore                                                        |
 | `activity-bar`     | `yes` or `no`           | Initial setting for visibility of activity bar (default no)                                |
-
+| `macros` | list of [[macros|Macros]] | User-configurable client commands |
 
 
 # Example
