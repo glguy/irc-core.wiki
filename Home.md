@@ -44,6 +44,10 @@ glirc collapses metadata to avoid allowing it to dominate the channel. Joins are
 
 Make sure that you're not connecting to a TLS enabled port without setting `tls: yes` in your configuration for that server. The port 6667 is common for unencrypted IRC and 6697 is common for TLS-enabled IRC.
 
+**What are the configuration file fields?**
+
+Run `glirc2 --config-format` to see all of the available configuration file fields.
+
 # Philosophy
 
 *glirc* is built around a philosophy that the client maintains a model of the IRC connection state and provides various views of that model. These views generally do not modify the underlying model. This means that operations like filtering, viewing the user list or ban list, or error messages do not get added to various windows but are provided in dynamic views.
