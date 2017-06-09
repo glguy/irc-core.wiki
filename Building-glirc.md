@@ -1,5 +1,3 @@
-Note that glirc currently requires GHC 8.0.1
-
 glirc uses recent versions of packages, make sure you package databases are
 up-to-date:
 
@@ -21,9 +19,9 @@ $ cabal install --dep
 $ cabal build
 ```
 
-Building with stack using ghc-8 resolver (lts-7 resolvers can work using --solver)
+Building with stack using lts-8 resolver
 
 ```
-$ stack init --resolver=ghc-8
+$ stack init --resolver=lts-8 --solver
 $ stack build
 ```
