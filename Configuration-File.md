@@ -7,6 +7,8 @@ Relative paths are relative to the home directory.
 
 Learn more about this file format at [config-value](http://hackage.haskell.org/package/config-value)
 
+Run `glirc2 --config-format` to dump a list of the available configuration fields.
+
 # Configuration sections
 
 | setting            | type                | description                                                                                |
