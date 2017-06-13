@@ -36,6 +36,7 @@ Client settings
 * `F2` toggle detailed view
 * `F3` toggle detailed activity bar
 * `F4` toggle metadata visibility
+* `F5` toggle split window layout
 
 Scrolling
 
@@ -50,3 +51,9 @@ Formatting
 * `C-_` underline
 * `C-]` italic
 * `C-o` reset formatting
+
+Digraphs
+
+* `M-k` insert digraph
+
+See the `/digraphs` command for a full list of available digraphs. This allows you to insert many glyphs that aren't on a standard keyboard into your chat messages. For example, to type a greek lambda `λ` you can type `l*` followed by `M-k`.
