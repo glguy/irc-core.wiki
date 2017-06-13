@@ -1,3 +1,5 @@
+The keyboard interface is rebindable via the configuration file. To see the current settings use the `/keymap` command.
+
 Note that these keybindings are using *Emacs* syntax. `C-a` means "hold
 control and press A". `M-a` means "hold meta key and press A". On most
 modern keyboards the *Meta* key is labeled *Alt* or *Option*.
