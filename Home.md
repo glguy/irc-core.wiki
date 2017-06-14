@@ -12,7 +12,7 @@
 * Dynamic, in-place message searching
 * Chanserv integration
 * Nicknames in chat messages are colored to match messages from that nickname
-* Support for /STATUSMSG/ messages (messages only voice or op users can see)
+* Support for _STATUSMSG_ messages (messages only voice or op users can see)
 * Run commands upon connection
 * Command macros
 * CERTFP and SASL authentication
