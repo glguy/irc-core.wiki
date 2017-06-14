@@ -2,7 +2,7 @@
 
 [OTR](https://otr.cypherpunks.ca) is a protocol for providing encryption, authentication, deniability, and perfect forward secrecy for chat clients. This protocol is supported by a wide-range of chat clients either directly or via plugins.
 
-Support for OTR is available in glirc via an optional plugin that links against the /libotr/ reference implementation.
+Support for OTR is available in glirc via an optional plugin that links against the _libotr_ reference implementation.
 
 ## Building
 
