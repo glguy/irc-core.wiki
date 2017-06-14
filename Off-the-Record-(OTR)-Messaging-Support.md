@@ -41,3 +41,6 @@ Commands:
 * `/extension OTR end` - End the OTR session in the current window
 * `/extension OTR ask <secret>` - Initiate the SMP protocol using a pre-shared secret
 * `/extension OTR secret <secret>` - Respond to an SMP question using a pre-shared secret
+* `/extension OTR status` - Display information for current connection
+* `/extension OTR trust` - Manually mark the current connection as trusted
+* `/extension OTR untrust` - Manually mark the current connection as untrusted
