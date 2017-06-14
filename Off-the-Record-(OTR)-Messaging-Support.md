@@ -33,6 +33,8 @@ extensions: [".config/glirc/glirc-otr.dylib"]
 
 OTR is only supported in direct messages and not for whole channels.
 
+Before you can use OTR or any particular server/nickname pair, you MUST generate a key for it [`/extension OTR keygen`].
+
 To start an OTR session type the chat message `?OTR?`
 
 Commands:
