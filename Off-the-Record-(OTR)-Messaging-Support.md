@@ -33,13 +33,10 @@ extensions: [".config/glirc/glirc-otr.dylib"]
 
 OTR is only supported in direct messages and not for whole channels.
 
-Before you can use OTR or any particular server/nickname pair, you MUST generate a key for it [`/extension OTR keygen`].
-
-To start an OTR session type the chat message `?OTR?`
+To start an OTR session or to refresh an existing one type the chat message `?OTR?`
 
 Commands:
 
-* `/extension OTR keygen` - Generate a new long-lived key pair for the current nickname/server pair
 * `/extension OTR end` - End the OTR session in the current window
 * `/extension OTR ask <secret>` - Initiate the SMP protocol using a pre-shared secret
 * `/extension OTR secret <secret>` - Respond to an SMP question using a pre-shared secret
