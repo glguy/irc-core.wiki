@@ -9,7 +9,7 @@ servers:
   * name:           "fn-tor"
     hostname:       "freenodeok2gncmy.onion"
     sasl-username:  "example"
-    sasl-ecdsa-key: ".config/glirc/sasl-ecdsa.pem"
+    sasl-ecdsa-key: "sasl-ecdsa.pem"
     socks-host:     "127.0.0.1"
     socks-port:     9050
     tls:            yes-insecure
