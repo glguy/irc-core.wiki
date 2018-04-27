@@ -13,9 +13,9 @@ Run `glirc2 --config-format` to dump a list of the available configuration field
 
 | setting            | type                | description                                                                                |
 |--------------------|---------------------|--------------------------------------------------------------------------------------------|
-| `defaults`         | [[server|Server Settings]] | These settings are used for all connections                                                |
-| `servers`          | list of [[servers|Server Settings]]     | These settings are used to override defaults when the hostname matches                     |
-| `palette`          | [[palette|Palette Configuration]] | Client color overrides                                                                     |
+| `defaults`         | [server](../Server-Settings) | These settings are used for all connections                                                |
+| `servers`          | list of [servers](../Server-Settings)     | These settings are used to override defaults when the hostname matches                     |
+| `palette`          | [palette](../Palette-Configuration) | Client color overrides                                                                     |
 | `window-names`     | text                | Names of windows (typically overridden on non QWERTY layouts)                              |
 | `nick-padding`     | nonnegative integer | Nicks are padded until they have the specified length                                      |
 | `extra-highlights` | list of text        | Extra words/nicks to highlight                                                             |
@@ -23,7 +23,7 @@ Run `glirc2 --config-format` to dump a list of the available configuration field
 | `url-opener`       | text                | Command to execute with URL parameter for `/url` e.g. gnome-open on GNOME or open on macOS |
 | `ignores`          | list of text        | Initial list of nicknames to ignore                                                        |
 | `activity-bar`     | `yes` or `no`           | Initial setting for visibility of activity bar (default no)                                |
-| `macros` | list of [[macros|Macros]] | User-configurable client commands |
+| `macros` | list of [macros](../Macros) | User-configurable client commands |
 
 
 # Example
