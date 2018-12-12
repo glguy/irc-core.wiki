@@ -23,6 +23,8 @@ Run `glirc2 --config-format` to dump a list of the available configuration field
 | `url-opener`       | text                | Command to execute with URL parameter for `/url` e.g. gnome-open on GNOME or open on macOS |
 | `ignores`          | list of text        | Initial list of nicknames to ignore                                                        |
 | `activity-bar`     | `yes` or `no`           | Initial setting for visibility of activity bar (default no)                                |
+| `bell-on-mention`  | `yes` or `no`       | Emit bell character to terminal on mention |
+| `layout` | `one-column` or `two-column` | Initial setting for window layout |
 | `macros` | list of [macros](../Macros) | User-configurable client commands |
 
 
