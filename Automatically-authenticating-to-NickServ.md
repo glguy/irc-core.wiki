@@ -14,7 +14,7 @@ Required configuration: `sasl-username: <username>`, `sasl-password: <password>`
     sasl-password  : "mypassword"
 ```
 
-## SASL: Username and ECDSA key
+## SASL: Username and ECDSA key (ECDSA-NIST256P-CHALLENGE)
 
 Freenode also supports authentication using a public/private key pair using `ECDSA-NIST256p-CHALLENGE`. To configure this you'll need [ecdsatool](https://github.com/kaniini/ecdsatool).
 
