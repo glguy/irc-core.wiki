@@ -1,13 +1,15 @@
 This article is targeted at connecting to Freenode, but the concepts should translate to other servers.
 
-## SASL: Username and Password
+## SASL: Username and Password (PLAIN)
 
 To authenticate to NickServ during the connection process you can specify your username and password in your configuration file as part of the server setting.
+
+Required configuration: `sasl-username: <username>`, `sasl-password: <password>`
 
 ```
   * name           : "fn"
     hostname       : "chat.freenode.net"
-    nick           : "myaccount"
+    nick           : "mynick"
     sasl-username  : "myaccount"
     sasl-password  : "mypassword"
 ```
@@ -24,6 +26,8 @@ Assign your public key to NickServ
 
 Update your configuration file. Remember that relative paths are relative to the configuration file.
 
+Required configuration: `sasl-username: <username>`, `sasl-ecdsa-key: <filepath>`
+
 ```
   * name           : "fn"
     hostname       : "chat.freenode.net"
@@ -32,9 +36,11 @@ Update your configuration file. Remember that relative paths are relative to the
     sasl-ecdsa-key : "path/to/key.pem"
 ```
 
-## TLS Client Certificate
+## SASL: TLS Client Certificate (EXTERNAL)
 
-You can authenticate to NickServ via the TLS layer using TLS client certificates. This is actually less optimal as compared to ECDSA above because the authentication is forwarded to NickServ *after* you connect due to the way Freenode is configured. The process is documented in the [CertFP article](https://freenode.net/kb/answer/certfp) on Freenode.
+You can authenticate to NickServ via the TLS layer using TLS client certificates. The process is documented in the [CertFP article](https://freenode.net/kb/answer/certfp) on Freenode.
+
+Required configuration: `tls: yes`, `sasl-username: <username>`, `tls-client-cert: <filepath>`
 
 ```
 /msg NickServ CERT ADD <CERTIFICATEFINGERPRINT>
@@ -43,8 +49,9 @@ You can authenticate to NickServ via the TLS layer using TLS client certificates
 ```
   * name           : "fn"
     hostname       : "chat.freenode.net"
-    nick           : "myaccount"
-    username       : "myaccount"
+    nick           : "mynick"
+    sasl-username  : "myaccount"
+    tls            : yes
     tls-client-cert: "path/to/cert.pem"
     tis-client-key : "path/to/key.pem"   -- optional if key is stored in cert file
 ```
