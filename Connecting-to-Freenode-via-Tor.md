@@ -11,7 +11,7 @@ servers:
     socks-host:      "127.0.0.1"
     socks-port:      9050
     sasl-username:   "glguy"
-    tls-client-cert: "certificate.pem"
+    tls-client-cert: "certificate.pem" # or sasl-ecdsa-key: "sasl-ecdsa.pem"
     tls:             yes-insecure
     tls-pubkey-fingerprint:
       "E0:1B:31:80:56:D9:78:C4:\
@@ -51,3 +51,5 @@ Register the resulting public key string printed to stdout with NickServ
 ```
 /msg nickserv set pubkey BASE64_ENCODED_PUBKEY
 ```
+
+Set `sasl-ecdsa-key: "sasl-ecdsa.pem"`
