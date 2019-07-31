@@ -20,7 +20,7 @@ make macos
 Copy the dynamic library to a permanent location and add it to your configuration file.
 
 ```
-cp glirc-otr.dylib ~/.config/glirc/
+cp glirc-otr.bundle ~/.config/glirc/
 ```
 
 Update your configuration file (`~/.config/glirc/config`) to list this extension. Remember that relative paths are relative to your home directory in the configuration file.
