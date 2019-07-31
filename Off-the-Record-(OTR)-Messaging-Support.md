@@ -26,7 +26,7 @@ cp glirc-otr.bundle ~/.config/glirc/
 Update your configuration file (`~/.config/glirc/config`) to list this extension. Remember that relative paths are relative to your home directory in the configuration file.
 
 ```
-extensions: [".config/glirc/glirc-otr.dylib"]
+extensions: [".config/glirc/glirc-otr.bundle"]
 ```
 
 ## Usage
