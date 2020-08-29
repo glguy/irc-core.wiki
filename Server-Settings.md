@@ -20,7 +20,8 @@ servers:
 | `realname`            | text                 | real name / GECOS                                              |
 | `password`            | text                 | server password                                                |
 | `sasl`                | sasl configuration   | SASL configuration section                                     |
-| `tls`                 | `yes`/`yes-insecure`/`no` | use TLS to connect (insecure mode disables certificate checks) |
+| `tls`                 | `yes`/`no`           | use TLS to connect (insecure mode disables certificate checks) |
+| `tls-verify`          | `yes` or `no`.       | verify hostname on server's TLS certificate                    |
 | `tls-client-cert`     | text                 | path to TLS client certificate                                 |
 | `tls-client-key`      | text                 | path to TLS client key                                         |
 | `tls-server-cert`     |  text                | path to TLS CA certificate to use when validating certificates |
