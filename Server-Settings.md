@@ -19,20 +19,51 @@ servers:
 | `username`            | text                 | server username                                                |
 | `realname`            | text                 | real name / GECOS                                              |
 | `password`            | text                 | server password                                                |
-| `sasl-username`       | text                 | SASL username                                                  |
-| `sasl-password`       | text                 | SASL password                                                  |
+| `sasl`                | sasl configuration   | SASL configuration section                                     |
 | `tls`                 | `yes`/`yes-insecure`/`no` | use TLS to connect (insecure mode disables certificate checks) |
 | `tls-client-cert`     | text                 | path to TLS client certificate                                 |
 | `tls-client-key`      | text                 | path to TLS client key                                         |
+| `tls-server-cert`     |  text                | path to TLS CA certificate to use when validating certificates |
 | `connect-cmds`        | list of text         | client commands to send upon connection                        |
 | `socks-host`          | text                 | hostname of SOCKS proxy to connect through                     |
 | `socks-port`          | number               | port number of SOCKS proxy to connect through                  |
-| `server-certificates` | list of text         | list of CA certificates to use when validating certificates    |
 | `chanserv-channels`   | list of text         | list of channels with chanserv op permission                   |
 | `flood-penalty`       | number               | cost in seconds per message                                    |
 | `flood-threshold`     | number               | threshold in seconds for burst                                 |
 | `message-hooks`       | list of text         | names of hooks to enable                                       |
 | `reconnect-attempts`  | int                  | number of reconnections to attempt on error                    |
 | `autoconnect`         | `yes` or `no`        | automatically connect at client startup                        |
-| `nick-completion`     | `default` or `slack` | set this to slack to use `@` sigils when completing nicks      |
 | `log-dir`             | text                 | path to directory for chat logs                                |
+
+# SASL configuration
+
+Three SASL mechanisms are supported. Use a configuration fragment below.
+
+## PLAIN
+
+The `PLAIN` mechanism sends a plaintext username and password.
+
+```
+sasl:
+  username: "yourusername"
+  password: "yourpassword"
+```
+
+## EXTERNAL
+
+Authenticate using an external authentication mechanism. This is typically a TLS client-side certificate.
+
+```
+sasl: mechanism: external
+```
+
+## ECDSA-NIST256P-CHALLENGE
+
+Authenticate using an elliptic-curve challenge response protocol: https://github.com/kaniini/ecdsatool
+
+```
+sasl:
+  mechanism: ecdsa-nist256p-challenge
+  username: "yourusername"
+  private-key: "somekey.pem"
+```
