@@ -44,8 +44,8 @@ defaults:
 
 -- Override the defaults when connecting to specific servers
 servers:
-  * name: "fn"
-    hostname:      "chat.freenode.net"
+  * name: "libera"
+    hostname:      "irc.libera.chat"
     sasl-username: "someuser"
     sasl-password: "somepass"
     socks-host:    "socks5.example.com"
