@@ -10,7 +10,6 @@ servers:
     socks-host:      "127.0.0.1"
     socks-port:      9050
     tls:             yes
-    tls-verify:      no -- Tor hidden services are verified by their onion names
     tls-client-cert: "certificate.pem"
     sasl: mechanism: external
 ```
