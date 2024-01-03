@@ -9,7 +9,7 @@ palette:
 
 | entry                 | type         | description                              |
 |-----------------------|--------------|------------------------------------------|
-| `nick-colors`         | list of attr | Use for nick highlights                  |
+| `identifier-colors`   | list of attr | Use for nickname and channel highlights  |
 | `self`                | attr         | our own nickname(s) outside of mentions  |
 | `self-highlight`      | attr         | our own nickname(s) in mentions          |
 | `time`                | attr         | timestamp on messages                    |
