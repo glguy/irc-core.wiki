@@ -46,8 +46,9 @@ defaults:
 servers:
   * name: "libera"
     hostname:      "irc.libera.chat"
-    sasl-username: "someuser"
-    sasl-password: "somepass"
+    sasl:
+        username: "someuser"
+        password: "somepass"
     socks-host:    "socks5.example.com"
     socks-port:    8080 -- defaults to 1080
 
