@@ -25,7 +25,7 @@ Run `glirc2 --config-format` to dump a list of the available configuration field
 | `activity-bar`     | `yes` or `no`           | Initial setting for visibility of activity bar (default no)                                |
 | `bell-on-mention`  | `yes` or `no`       | Emit bell character to terminal on mention |
 | `layout` | `one-column` or `two-column` | Initial setting for window layout |
-| `macros` | list of [macros](../Macros) | User-configurable client commands |
+| `macros` | list of [macros](Macros) | User-configurable client commands |
 
 
 # Example
